@@ -1,5 +1,7 @@
 # CMake project for beginners
 
+> **Archived:** This repository has been archived and is now read-only. Its beginner CMake starter and tutorial walkthrough have been folded into my C++ practice repository (currently being organized with companion study-guide docs before publishing). For current public practice repos and study guides, see [telpirion.com/study](https://telpirion.com/study).
+
 Hello! This repo is intended for developers attempting to learn C++. I've
 created this project design so that it is both simple to use and demonstrates
 some of the best practices for creating modern C++ projects.
